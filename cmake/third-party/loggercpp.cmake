@@ -2,7 +2,7 @@ if ( ${BUILD_LOGGERCPP} )
     include (ExternalProject)
     ExternalProject_Add(loggercpp
       GIT_REPOSITORY https://github.com/juanmanzanero/logger-cpp.git
-      GIT_TAG main
+      GIT_TAG e1b9708a630097e649a03f331fa56894ffca16d4
       PREFIX "${THIRD_PARTY_DIR}/loggercpp"
       SOURCE_DIR ${THIRD_PARTY_DIR}/loggercpp/source
       BINARY_DIR ${THIRD_PARTY_DIR}/loggercpp/build 
